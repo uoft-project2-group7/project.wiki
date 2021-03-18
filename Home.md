@@ -22,6 +22,7 @@
   - ads?
 
 # Pages
+![Rough mockup of how our pages will look like.](https://user-images.githubusercontent.com/11519585/111709562-32f14080-881e-11eb-8f06-96592e792835.png)
 
 ## Main
 
@@ -34,8 +35,6 @@
 - username / email / password
 - fantasy name
   - team image (if we have time)
-
-
 
 ## Team Creation
 
